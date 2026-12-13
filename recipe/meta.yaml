@@ -3,7 +3,7 @@
 
 package:
   name: r-rcdk
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6fe80388eb219fa490ea1ff1cd0681ab554ec95de79cfb250056834f3a643bb1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
